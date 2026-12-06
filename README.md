@@ -1,16 +1,36 @@
-## Hi there 👋
 
-<!--
-**TjayUX/TjayUX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# tjay ✦
+**UI/UX Designer**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Designing clean interfaces & digital experiences.
+
+<br/>
+
+### SELECTED WORK
+
+<a href="PROJECT_LINK_1">
+<img src="PROJECT_IMAGE_1" width="280" />
+</a>
+<a href="PROJECT_LINK_2">
+<img src="PROJECT_IMAGE_2" width="280" />
+</a>
+<a href="PROJECT_LINK_3">
+<img src="PROJECT_IMAGE_3" width="280" />
+</a>
+
+<br/>
+
+**01 — Project One**　 **02 — Project Two**　 **03 — Project Three**
+
+<br/>
+
+### TOOLS
+`Figma` `Framer` `Photoshop` `Illustrator`
+
+<br/>
+
+[Portfolio](YOUR_PORTFOLIO) · [Dribbble](YOUR_DRIBBBLE) · [Contact](YOUR_EMAIL)
+
+</div>
